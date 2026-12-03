@@ -1,0 +1,24 @@
+name: Release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set version from tag
+        run: |
+          v="${GITHUB_REF_NAME#v}"
+          jq --arg v "$v" '.version = $v' custom_components/netgear_wax_luci/manifest.json > m.json
+          mv m.json custom_components/netgear_wax_luci/manifest.json
+      - name: Zip
+        run: cd custom_components/netgear_wax_luci && zip -r "$GITHUB_WORKSPACE/netgear_wax_luci.zip" . -x '__pycache__/*'
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: netgear_wax_luci.zip

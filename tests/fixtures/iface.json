@@ -1,0 +1,927 @@
+[
+ {
+  "rx_bytes": 0,
+  "tx_bytes": 0,
+  "id": "99",
+  "is_up": false,
+  "tx_packets": 0,
+  "uptime": 0,
+  "rx_packets": 0,
+  "ifname": "br-99",
+  "macaddr": "00:00:00:00:00:00",
+  "name": "br-99"
+ },
+ {
+  "rx_bytes": 0,
+  "tx_bytes": 0,
+  "id": "guest",
+  "is_up": false,
+  "tx_packets": 0,
+  "uptime": 0,
+  "rx_packets": 0,
+  "ifname": "br-guest",
+  "macaddr": "00:00:00:00:00:00",
+  "name": "br-guest"
+ },
+ {
+  "rx_bytes": 2062456125,
+  "tx_bytes": 8071749875,
+  "id": "lan",
+  "is_up": true,
+  "tx_packets": 15811185,
+  "uptime": 5019022,
+  "rx_packets": 10706675,
+  "ifname": "br-lan",
+  "macaddr": "xx:xx:xx:xx:78:F8",
+  "name": "br-lan"
+ },
+ {
+  "rx_bytes": 0,
+  "tx_bytes": 948,
+  "id": "mgmt",
+  "is_up": true,
+  "tx_packets": 10,
+  "uptime": 4401749,
+  "rx_packets": 0,
+  "ifname": "br-mgmt",
+  "macaddr": "xx:xx:xx:xx:DD:7A",
+  "name": "br-mgmt"
+ },
+ {
+  "encr": "sae-mixed+ccmp",
+  "ifname": "ath0",
+  "tx_bytes": "113482419081",
+  "id": {
+   "wdev": "ath0",
+   "netid": "wifi0.network1",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": true,
+  "rx_packets": "272209",
+  "rx_bytes": "43368006406",
+  "tx_packets": "0",
+  "name": "HomeNet",
+  "mode_display": "ap",
+  "guest_network": "Disable",
+  "macaddr": "xx:xx:xx:xx:78:F9",
+  "device": "wifi0"
+ },
+ {
+  "encr": "psk2+ccmp",
+  "ifname": "ath01",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath01",
+   "netid": "wifi0.network2",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": true,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "HomeIoT",
+  "mode_display": "ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi0"
+ },
+ {
+  "encr": "psk2+ccmp",
+  "ifname": "ath02",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath02",
+   "netid": "wifi0.network3",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": false,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR0000AA_3",
+  "mode_display": "ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi0"
+ },
+ {
+  "encr": "psk2+ccmp",
+  "ifname": "ath03",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath03",
+   "netid": "wifi0.network4",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": false,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR0000AA_4",
+  "mode_display": "ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi0"
+ },
+ {
+  "encr": "psk2+ccmp",
+  "ifname": "ath04",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath04",
+   "netid": "wifi0.network5",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": false,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR0000AA_5",
+  "mode_display": "ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi0"
+ },
+ {
+  "encr": "psk2+ccmp",
+  "ifname": "ath05",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath05",
+   "netid": "wifi0.network6",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": false,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR0000AA_6",
+  "mode_display": "ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi0"
+ },
+ {
+  "encr": "psk2+ccmp",
+  "ifname": "ath06",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath06",
+   "netid": "wifi0.network7",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": false,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR0000AA_7",
+  "mode_display": "ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi0"
+ },
+ {
+  "encr": "psk2+ccmp",
+  "ifname": "ath07",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath07",
+   "netid": "wifi0.network8",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": false,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR0000AA_8",
+  "mode_display": "ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi0"
+ },
+ {
+  "encr": "none",
+  "ifname": "ath08",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath08",
+   "netid": "wifi0.network9",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "guest_network": "Disable",
+  "rx_bytes": 0,
+  "rx_packets": 0,
+  "tx_packets": 0,
+  "name": "nawds_bridge",
+  "mode_display": "wds_bridge",
+  "is_up": false,
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi0"
+ },
+ {
+  "encr": "none",
+  "ifname": "ath24",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath24",
+   "netid": "wifi0.network10",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "guest_network": "Disable",
+  "rx_bytes": 0,
+  "rx_packets": 0,
+  "tx_packets": 0,
+  "name": "nawds_bridge",
+  "mode_display": "wds_ap",
+  "is_up": false,
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi0"
+ },
+ {
+  "encr": "none",
+  "ifname": "ath20",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath20",
+   "netid": "wifi0.network11",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": false,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR0000AA_1",
+  "mode_display": "wds_ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi0"
+ },
+ {
+  "encr": "none",
+  "ifname": "ath21",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath21",
+   "netid": "wifi0.network12",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": false,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR0000AA_2",
+  "mode_display": "wds_ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi0"
+ },
+ {
+  "encr": "none",
+  "ifname": "ath22",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath22",
+   "netid": "wifi0.network13",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": false,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR0000AA_3",
+  "mode_display": "wds_ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi0"
+ },
+ {
+  "encr": "none",
+  "ifname": "ath23",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath23",
+   "netid": "wifi0.network14",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": false,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR0000AA_4",
+  "mode_display": "wds_ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi0"
+ },
+ {
+  "encr": "none",
+  "ifname": "ath25",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath25",
+   "netid": "wifi0.network15",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "guest_network": "Disable",
+  "rx_bytes": 0,
+  "rx_packets": 0,
+  "tx_packets": 0,
+  "name": "AP SSID",
+  "mode_display": "wds_sta",
+  "is_up": false,
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi0"
+ },
+ {
+  "encr": "none",
+  "ifname": "ath26",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath26",
+   "netid": "wifi0.network16",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "guest_network": "Disable",
+  "rx_bytes": 0,
+  "rx_packets": 0,
+  "tx_packets": 0,
+  "name": "AP SSID",
+  "mode_display": "sta",
+  "is_up": false,
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi0"
+ },
+ {
+  "encr": "none",
+  "ifname": "ath32",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath32",
+   "netid": "wifi0.network17",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "guest_network": "Disable",
+  "rx_bytes": 0,
+  "rx_packets": 0,
+  "tx_packets": 0,
+  "name": "MESH_WDS",
+  "mode_display": "mesh",
+  "is_up": false,
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi0"
+ },
+ {
+  "encr": "none",
+  "ifname": "ath27",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath27",
+   "netid": "wifi0.network18",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "guest_network": "Disable",
+  "rx_bytes": 0,
+  "rx_packets": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR_GuestNetwork",
+  "mode_display": "ap",
+  "is_up": false,
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi0"
+ },
+ {
+  "rx_bytes": 0,
+  "ifname": "scan_0",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "scan_0",
+   "netid": "wifi0.network19",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "guest_network": "Disable",
+  "rx_packets": 0,
+  "tx_packets": 0,
+  "name": "scan_0",
+  "mode_display": "ap",
+  "is_up": false,
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi0"
+ },
+ {
+  "encr": "psk2+ccmp",
+  "ifname": "mgmt0",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "mgmt0",
+   "netid": "wifi0.network20",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": true,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "WAX2140000AA-CONFIG-ONLY",
+  "mode_display": "ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi0"
+ },
+ {
+  "encr": "sae-mixed+ccmp",
+  "ifname": "ath1",
+  "tx_bytes": "216737190239",
+  "id": {
+   "wdev": "ath1",
+   "netid": "wifi1.network1",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": true,
+  "rx_packets": "2899",
+  "rx_bytes": "60004157363",
+  "tx_packets": "0",
+  "name": "HomeNet",
+  "mode_display": "ap",
+  "guest_network": "Disable",
+  "macaddr": "xx:xx:xx:xx:78:FA",
+  "device": "wifi1"
+ },
+ {
+  "encr": "psk2+ccmp",
+  "ifname": "ath11",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath11",
+   "netid": "wifi1.network2",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": false,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "HomeIoT",
+  "mode_display": "ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi1"
+ },
+ {
+  "encr": "psk2+ccmp",
+  "ifname": "ath12",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath12",
+   "netid": "wifi1.network3",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": false,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR0000AA_3",
+  "mode_display": "ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi1"
+ },
+ {
+  "encr": "psk2+ccmp",
+  "ifname": "ath13",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath13",
+   "netid": "wifi1.network4",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": false,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR0000AA_4",
+  "mode_display": "ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi1"
+ },
+ {
+  "encr": "psk2+ccmp",
+  "ifname": "ath14",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath14",
+   "netid": "wifi1.network5",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": false,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR0000AA_5",
+  "mode_display": "ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi1"
+ },
+ {
+  "encr": "psk2+ccmp",
+  "ifname": "ath15",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath15",
+   "netid": "wifi1.network6",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": false,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR0000AA_6",
+  "mode_display": "ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi1"
+ },
+ {
+  "encr": "psk2+ccmp",
+  "ifname": "ath16",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath16",
+   "netid": "wifi1.network7",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": false,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR0000AA_7",
+  "mode_display": "ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi1"
+ },
+ {
+  "encr": "psk2+ccmp",
+  "ifname": "ath17",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath17",
+   "netid": "wifi1.network8",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": false,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR0000AA_8",
+  "mode_display": "ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi1"
+ },
+ {
+  "encr": "none",
+  "ifname": "ath18",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath18",
+   "netid": "wifi1.network9",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "guest_network": "Disable",
+  "rx_bytes": 0,
+  "rx_packets": 0,
+  "tx_packets": 0,
+  "name": "nawds_bridge",
+  "mode_display": "wds_bridge",
+  "is_up": false,
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi1"
+ },
+ {
+  "encr": "none",
+  "ifname": "ath54",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath54",
+   "netid": "wifi1.network10",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "guest_network": "Disable",
+  "rx_bytes": 0,
+  "rx_packets": 0,
+  "tx_packets": 0,
+  "name": "nawds_bridge",
+  "mode_display": "wds_ap",
+  "is_up": false,
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi1"
+ },
+ {
+  "encr": "none",
+  "ifname": "ath50",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath50",
+   "netid": "wifi1.network11",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": false,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR0000AA_1",
+  "mode_display": "wds_ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi1"
+ },
+ {
+  "encr": "none",
+  "ifname": "ath51",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath51",
+   "netid": "wifi1.network12",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": false,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR0000AA_2",
+  "mode_display": "wds_ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi1"
+ },
+ {
+  "encr": "none",
+  "ifname": "ath52",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath52",
+   "netid": "wifi1.network13",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": false,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR0000AA_3",
+  "mode_display": "wds_ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi1"
+ },
+ {
+  "encr": "none",
+  "ifname": "ath53",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath53",
+   "netid": "wifi1.network14",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "is_up": false,
+  "rx_packets": 0,
+  "rx_bytes": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR0000AA_4",
+  "mode_display": "wds_ap",
+  "guest_network": "Disable",
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi1"
+ },
+ {
+  "encr": "none",
+  "ifname": "ath55",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath55",
+   "netid": "wifi1.network15",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "guest_network": "Disable",
+  "rx_bytes": 0,
+  "rx_packets": 0,
+  "tx_packets": 0,
+  "name": "AP SSID_5G",
+  "mode_display": "wds_sta",
+  "is_up": false,
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi1"
+ },
+ {
+  "encr": "none",
+  "ifname": "ath56",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath56",
+   "netid": "wifi1.network16",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "guest_network": "Disable",
+  "rx_bytes": 0,
+  "rx_packets": 0,
+  "tx_packets": 0,
+  "name": "AP SSID_5G",
+  "mode_display": "sta",
+  "is_up": false,
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi1"
+ },
+ {
+  "encr": "none",
+  "ifname": "ath35",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath35",
+   "netid": "wifi1.network17",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "guest_network": "Disable",
+  "rx_bytes": 0,
+  "rx_packets": 0,
+  "tx_packets": 0,
+  "name": "MESH_WDS_5G",
+  "mode_display": "mesh",
+  "is_up": false,
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi1"
+ },
+ {
+  "encr": "none",
+  "ifname": "ath57",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "ath57",
+   "netid": "wifi1.network18",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "guest_network": "Disable",
+  "rx_bytes": 0,
+  "rx_packets": 0,
+  "tx_packets": 0,
+  "name": "NETGEAR_GuestNetwork",
+  "mode_display": "ap",
+  "is_up": false,
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi1"
+ },
+ {
+  "rx_bytes": 0,
+  "ifname": "scan_1",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "scan_1",
+   "netid": "wifi1.network19",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "guest_network": "Disable",
+  "rx_packets": 0,
+  "tx_packets": 0,
+  "name": "scan_1",
+  "mode_display": "ap",
+  "is_up": false,
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi1"
+ },
+ {
+  "rx_bytes": 0,
+  "ifname": "scan_2",
+  "tx_bytes": 0,
+  "id": {
+   "wdev": "scan_2",
+   "netid": "wifi2.network1",
+   "iwdata": {
+    "ssid": "<redacted>",
+    "key": "<redacted>"
+   }
+  },
+  "guest_network": "Disable",
+  "rx_packets": 0,
+  "tx_packets": 0,
+  "name": "scan_2",
+  "mode_display": "mon",
+  "is_up": false,
+  "macaddr": "00:00:00:00:00:00",
+  "device": "wifi2"
+ }
+]

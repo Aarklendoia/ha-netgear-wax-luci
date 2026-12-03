@@ -1,0 +1,87 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "NETGEAR WAX",
+        "description": "NETGEAR access point with the LuCI web UI (WAX214). Only the device password is needed: the user name is always admin.",
+        "data": {
+          "host": "Host",
+          "password": "Device password"
+        },
+        "data_description": {
+          "host": "IP address or host name of the access point."
+        }
+      },
+      "reauth_confirm": {
+        "title": "New password",
+        "description": "The access point {host} refused the stored password.",
+        "data": {
+          "password": "Device password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Password refused. Careful: the device locks login after several failures.",
+      "cannot_connect": "Cannot reach the access point over HTTPS."
+    },
+    "abort": {
+      "already_configured": "This access point is already configured.",
+      "reauth_successful": "Password updated."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options",
+        "data": {
+          "track_clients": "Track Wi-Fi devices (presence)"
+        },
+        "data_description": {
+          "track_clients": "Creates one tracker per connected device, disabled by default: enable the ones you care about."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "clients": {
+        "name": "Wi-Fi clients"
+      },
+      "clients_24": {
+        "name": "2.4 GHz clients"
+      },
+      "clients_5": {
+        "name": "5 GHz clients"
+      },
+      "lan_rx": {
+        "name": "LAN received"
+      },
+      "lan_tx": {
+        "name": "LAN sent"
+      },
+      "boot_time": {
+        "name": "Boot time"
+      },
+      "channel": {
+        "name": "{band} GHz channel"
+      },
+      "txpower": {
+        "name": "{band} GHz transmit power"
+      },
+      "noise": {
+        "name": "{band} GHz noise"
+      },
+      "bitrate": {
+        "name": "{band} GHz max bitrate"
+      }
+    },
+    "binary_sensor": {
+      "radio": {
+        "name": "Radio {band} GHz"
+      },
+      "ssid": {
+        "name": "{ssid} ({band} GHz)"
+      }
+    }
+  }
+}

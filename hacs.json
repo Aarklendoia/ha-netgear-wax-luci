@@ -1,0 +1,7 @@
+{
+  "name": "NETGEAR WAX (LuCI)",
+  "render_readme": true,
+  "homeassistant": "2025.2.0",
+  "zip_release": true,
+  "filename": "netgear_wax_luci.zip"
+}
