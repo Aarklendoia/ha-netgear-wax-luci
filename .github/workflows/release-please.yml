@@ -1,0 +1,38 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  release-please:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: googleapis/release-please-action@v4
+        id: release
+        with:
+          # As in the owner's other projects: with a personal token, the release
+          # pull request runs its checks at once; the GITHUB_TOKEN's wait for an
+          # approval. Without the secret, the GITHUB_TOKEN.
+          token: ${{ secrets.RELEASE_PLEASE_TOKEN || github.token }}
+          config-file: release-please-config.json
+          manifest-file: .release-please-manifest.json
+
+      # HACS installs the zip attached to the release (hacs.json: zip_release).
+      # Built here rather than on `release: published`, which a release made
+      # with the GITHUB_TOKEN would not trigger.
+      - uses: actions/checkout@v4
+        if: ${{ steps.release.outputs.release_created }}
+      - name: Zip and attach to the release
+        if: ${{ steps.release.outputs.release_created }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.release.outputs.tag_name }}
+        run: |
+          cd custom_components/netgear_wax_luci
+          zip -r "$GITHUB_WORKSPACE/netgear_wax_luci.zip" . -x '__pycache__/*'
+          gh release upload "$TAG" "$GITHUB_WORKSPACE/netgear_wax_luci.zip" --clobber
