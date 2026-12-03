@@ -1,11 +1,5 @@
 # Changelog
 
-## 0.1.3 — 2026-12-03
-
-- Integration icon (`brand/icon.png`), shown in Home Assistant and HACS.
-- Tests: the repository root is on the import path, so CI finds
-  `custom_components`.
-
 ## 0.1.2 — 2026-12-03
 
 First version working against a real WAX214 (firmware 2.1.1.3).
